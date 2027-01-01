@@ -5,11 +5,12 @@ writes, a score out of 100, and a number. The judge ranks receipts first on
 being whole, then on the score, then on whether the sentence fits one person
 alone and no other.
 
-The line reads as a captured receipt from a real correction round: the red pen
-struck the apology and the explanatory sentence, kept the two figures (90, 120)
-and the rule that followed, and let the second letter stand on a date, a time
-and the attached proof. The lesson is the writer's hand itself: state the
-damage in figures, name who acts next, never ask to be forgiven. That is true
-of this one writer and not of any generic advice column.
+This line reads as a captured receipt from one correction round. The red pen
+struck the formal greeting "I hope this finds you well" and every softener
+"no rush at all", but kept two concrete figures (the 90 and the 120) and kept
+exactly one "please" at the close. What remains is the writer's hand: a figure,
+a clock time, and one word of manners, in that order, with every apology and
+softener crossed out. That is a trait true of this one writer and of nobody
+else, not generic advice.
 
-Score 100/100, receipt number 0417. 288 characters, inside the 1-400 gate.
+Score 100/100, receipt number 0417. 237 characters, inside the 1-400 gate.
